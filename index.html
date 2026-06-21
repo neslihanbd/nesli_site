@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Neslihan Bulur Demirel | Akademik Profil</title>
+    <meta name="description" content="Dr. Neslihan Bulur Demirel — Üsküdar Üniversitesi Yeni Medya ve İletişim. İletişim Sosyolojisi, Dijital Platform Araştırmaları, Teknoloji Politikaları, Kültürel Çalışmalar.">
+    <meta name="author" content="Dr. Neslihan Bulur Demirel">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dr. Neslihan Bulur Demirel | Akademik Profil">
+    <meta property="og:description" content="Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü araştırmacısı.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================================================
+         Header & Navigation
+    ============================================================ -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">NBD.</a>
+            <nav class="navbar" aria-label="Ana navigasyon">
+                <ul class="nav-list">
+                    <li><a href="#home"    class="nav-link active" data-tr="Hakkımda"  data-en="About">Hakkımda</a></li>
+                    <li><a href="#about"   class="nav-link"        data-tr="Biyografi"  data-en="Bio">Biyografi</a></li>
+                    <li><a href="#cv"      class="nav-link"        data-tr="Özgeçmiş"   data-en="CV">Özgeçmiş</a></li>
+                    <li><a href="#publications" class="nav-link"   data-tr="Yayınlar"   data-en="Publications">Yayınlar</a></li>
+                    <li><a href="#contact" class="nav-link"        data-tr="İletişim"   data-en="Contact">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="toggle-btn" id="langToggle" title="Switch language" aria-label="Switch language">
+                    <span class="lang-label">EN</span>
+                </button>
+                <button class="toggle-btn" id="themeToggle" title="Tema değiştir" aria-label="Karanlık/Aydınlık tema">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <div class="mobile-menu-btn" role="button" aria-label="Menüyü aç/kapat" tabindex="0">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============================================================
+             Hero Section
+        ============================================================ -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+
+                <!-- Text -->
+                <div class="hero-text reveal">
+                    <span class="greeting" data-tr="Merhaba, ben" data-en="Hello, I am">Merhaba, ben</span>
+                    <h1 class="name">Neslihan Bulur Demirel</h1>
+
+                    <div class="title-wrapper" aria-live="polite">
+                        <span id="typedTitle"></span><span class="cursor" aria-hidden="true"></span>
+                    </div>
+
+                    <p class="bio-summary"
+                       data-tr="Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü'nde Dr. olarak görev yapmaktayım. İletişim sosyolojisi, dijital platform araştırmaları, teknoloji politikaları ve kültürel çalışmalar alanlarında araştırmalar yürütmekteyim."
+                       data-en="I work as a Dr. at the Department of New Media and Communication, Üsküdar University. I conduct research in communication sociology, digital platform studies, technology policies, and cultural studies.">
+                        Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü'nde Dr. olarak görev yapmaktayım. İletişim sosyolojisi, dijital platform araştırmaları, teknoloji politikaları ve kültürel çalışmalar alanlarında araştırmalar yürütmekteyim.
+                    </p>
+
+                    <!-- Research Tags -->
+                    <div class="research-tags" aria-label="Araştırma alanları">
+                        <span class="tag" data-tr="İletişim Sosyolojisi"        data-en="Communication Sociology">İletişim Sosyolojisi</span>
+                        <span class="tag" data-tr="Dijital Platform Araştırmaları" data-en="Digital Platform Studies">Dijital Platform Araştırmaları</span>
+                        <span class="tag" data-tr="Teknoloji Politikaları"      data-en="Technology Policies">Teknoloji Politikaları</span>
+                        <span class="tag" data-tr="Kültürel Çalışmalar"         data-en="Cultural Studies">Kültürel Çalışmalar</span>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="social-links">
+                        <a href="mailto:neslihan.bulur@uskudar.edu.tr" class="social-icon" aria-label="E-posta" title="E-posta">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://orcid.org/0000-0001-6148-5556" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID">
+                            <i class="fab fa-orcid" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://scholar.google.com/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.researchgate.net/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate">
+                            <i class="fab fa-researchgate" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="hero-image-container reveal">
+                    <div class="image-wrapper">
+                        <img
+                            src="profile.jpeg"
+                            alt="Dr. Neslihan Bulur Demirel"
+                            class="profile-img"
+                            id="profileImage"
+                            loading="eager"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Neslihan+Bulur+Demirel&size=400&background=0f172a&color=ffffff&bold=true&font-size=0.35'"
+                        >
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================
+             About / Biyografi Section
+        ============================================================ -->
+        <section id="about" class="about section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-tr="Biyografi" data-en="Biography">Biyografi</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="about-content reveal">
+                    <p data-tr="Neslihan Bulur Demirel, lisans eğitimini Anadolu Üniversitesi İletişim Tasarımı ve Yönetimi Bölümü'nde (2011–2017) ve aynı dönemde Anadolu Üniversitesi Sosyoloji çift anadal programında (2014–2018) tamamlamıştır. Uluslararası İlişkiler alanında ise Anadolu Üniversitesi Açıköğretim Fakültesi'nden lisans derecesini almıştır (2014–2018)."
+                       data-en="Neslihan Bulur Demirel completed her undergraduate studies at Anadolu University, Department of Communication Design and Management (2011–2017), and simultaneously in a double major program in Sociology (2014–2018). She also holds a bachelor's degree in International Relations from Anadolu University's Open Education Faculty (2014–2018).">
+                        Neslihan Bulur Demirel, lisans eğitimini Anadolu Üniversitesi İletişim Tasarımı ve Yönetimi Bölümü'nde (2011–2017) ve aynı dönemde Anadolu Üniversitesi Sosyoloji çift anadal programında (2014–2018) tamamlamıştır. Uluslararası İlişkiler alanında ise Anadolu Üniversitesi Açıköğretim Fakültesi'nden lisans derecesini almıştır (2014–2018).
+                    </p>
+                    <p data-tr="Yüksek lisans derecesini, Galatasaray Üniversitesi Stratejik İletişim Araştırmaları programında 2020 yılında tamamlamıştır (GNO: 3.49). Yüksek lisans tezinde gözetim toplumu ve yeni iletişim teknolojileri bağlamında Z kuşağını incelemiştir."
+                       data-en="She completed her master's degree in Strategic Communication Research at Galatasaray University in 2020 (GPA: 3.49). Her master's thesis examined Generation Z in the context of surveillance society and new communication technologies.">
+                        Yüksek lisans derecesini, Galatasaray Üniversitesi Stratejik İletişim Araştırmaları programında 2020 yılında tamamlamıştır (GNO: 3.49). Yüksek lisans tezinde gözetim toplumu ve yeni iletişim teknolojileri bağlamında Z kuşağını incelemiştir.
+                    </p>
+                    <p data-tr="2025 yılında Marmara Üniversitesi İletişim Bilimleri Doktora Programı'nı 3.88 genel not ortalamasıyla tamamlamıştır. Doktora çalışmasında dijital platformlarda çevre gönüllülerinin tekno-politika ve sosyal kimlik dinamikleri ile iklim değişikliği tartışmalarını ele almıştır."
+                       data-en="In 2025, she completed her Ph.D. in Communication Sciences at Marmara University with a GPA of 3.88. Her doctoral research focused on the techno-political and social identity dynamics of environmental volunteers on digital platforms and climate change debates.">
+                        2025 yılında Marmara Üniversitesi İletişim Bilimleri Doktora Programı'nı 3.88 genel not ortalamasıyla tamamlamıştır. Doktora çalışmasında dijital platformlarda çevre gönüllülerinin tekno-politika ve sosyal kimlik dinamikleri ile iklim değişikliği tartışmalarını ele almıştır.
+                    </p>
+                    <p data-tr="İletişim sosyolojisi, dijital platform araştırmaları, teknoloji politikaları, yapay zeka etiği, iklim iletişimi ve kültürel çalışmalar, ilgi duyduğu başlıca akademik alanlardır. Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü'nde araştırma görevlisi doktor olarak görev yapmaktadır."
+                       data-en="Her primary academic interests include communication sociology, digital platform research, technology policies, AI ethics, climate communication, and cultural studies. She serves as a research fellow (Dr.) in the Department of New Media and Communication at Üsküdar University.">
+                        İletişim sosyolojisi, dijital platform araştırmaları, teknoloji politikaları, yapay zeka etiği, iklim iletişimi ve kültürel çalışmalar, ilgi duyduğu başlıca akademik alanlardır. Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü'nde araştırma görevlisi doktor olarak görev yapmaktadır.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             CV Section
+        ============================================================ -->
+        <section id="cv" class="cv section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-tr="Özgeçmiş" data-en="Curriculum Vitae">Özgeçmiş</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="cv-content">
+
+                    <!-- Eğitim -->
+                    <div class="cv-card reveal">
+                        <div class="cv-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                        <div class="cv-details">
+                            <h3 data-tr="Eğitim" data-en="Education">Eğitim</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <span class="date">2020 – 2025</span>
+                                    <h4 data-tr="Doktora, İletişim Bilimleri" data-en="Ph.D., Communication Sciences">Doktora, İletişim Bilimleri</h4>
+                                    <p data-tr="Marmara Üniversitesi · GNO: 3.88" data-en="Marmara University · GPA: 3.88">Marmara Üniversitesi · GNO: 3.88</p>
+                                    <p class="thesis-note"
+                                       data-tr="Tez: Tekno-Politika ve Sosyal Kimlik: Dijital Platformlarda Çevre Gönüllüleri ve İklim Değişikliği Tartışmaları"
+                                       data-en="Thesis: Techno-Policy and Social Identity: Environmental Volunteers and Climate Change Debates on Digital Platforms">
+                                        Tez: Tekno-Politika ve Sosyal Kimlik: Dijital Platformlarda Çevre Gönüllüleri ve İklim Değişikliği Tartışmaları
+                                    </p>
+                                </li>
+                                <li>
+                                    <span class="date">2017 – 2020</span>
+                                    <h4 data-tr="Yüksek Lisans, Stratejik İletişim Araştırmaları" data-en="M.A., Strategic Communication Research">Yüksek Lisans, Stratejik İletişim Araştırmaları</h4>
+                                    <p data-tr="Galatasaray Üniversitesi · GNO: 3.49" data-en="Galatasaray University · GPA: 3.49">Galatasaray Üniversitesi · GNO: 3.49</p>
+                                    <p class="thesis-note"
+                                       data-tr="Tez: Gözetim Toplumu ve Yeni İletişim Teknolojileri: Z Kuşağı Üzerine Bir İnceleme"
+                                       data-en="Thesis: Surveillance Society and New Communication Technologies: A Study on Generation Z">
+                                        Tez: Gözetim Toplumu ve Yeni İletişim Teknolojileri: Z Kuşağı Üzerine Bir İnceleme
+                                    </p>
+                                </li>
+                                <li>
+                                    <span class="date">2014 – 2018</span>
+                                    <h4 data-tr="Lisans, Sosyoloji (Çift Anadal)" data-en="B.A., Sociology (Double Major)">Lisans, Sosyoloji (Çift Anadal)</h4>
+                                    <p data-tr="Anadolu Üniversitesi · GNO: 3.33" data-en="Anadolu University · GPA: 3.33">Anadolu Üniversitesi · GNO: 3.33</p>
+                                </li>
+                                <li>
+                                    <span class="date">2014 – 2018</span>
+                                    <h4 data-tr="Lisans, Uluslararası İlişkiler (AÖF)" data-en="B.A., International Relations (Distance Learning)">Lisans, Uluslararası İlişkiler (AÖF)</h4>
+                                    <p data-tr="Anadolu Üniversitesi" data-en="Anadolu University">Anadolu Üniversitesi</p>
+                                </li>
+                                <li>
+                                    <span class="date">2011 – 2017</span>
+                                    <h4 data-tr="Lisans, İletişim Tasarımı ve Yönetimi" data-en="B.A., Communication Design and Management">Lisans, İletişim Tasarımı ve Yönetimi</h4>
+                                    <p data-tr="Anadolu Üniversitesi · GNO: 3.39" data-en="Anadolu University · GPA: 3.39">Anadolu Üniversitesi · GNO: 3.39</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Kariyer -->
+                    <div class="cv-card reveal">
+                        <div class="cv-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+                        <div class="cv-details">
+                            <h3 data-tr="Akademik Görevler" data-en="Academic Positions">Akademik Görevler</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <span class="date" data-tr="2025 – Halen" data-en="2025 – Present">2025 – Halen</span>
+                                    <h4 data-tr="Araştırma Görevlisi Doktor" data-en="Research Fellow (Dr.)">Araştırma Görevlisi Doktor</h4>
+                                    <p data-tr="Üsküdar Üniversitesi, Yeni Medya ve İletişim Bölümü" data-en="Üsküdar University, Department of New Media and Communication">Üsküdar Üniversitesi, Yeni Medya ve İletişim Bölümü</p>
+                                </li>
+                                <li>
+                                    <span class="date">2018 – 2025</span>
+                                    <h4 data-tr="Araştırma Görevlisi" data-en="Research Assistant">Araştırma Görevlisi</h4>
+                                    <p data-tr="Üsküdar Üniversitesi, Yeni Medya ve İletişim Bölümü" data-en="Üsküdar University, Department of New Media and Communication">Üsküdar Üniversitesi, Yeni Medya ve İletişim Bölümü</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Yabancı Dil -->
+                    <div class="cv-card reveal">
+                        <div class="cv-icon"><i class="fas fa-language" aria-hidden="true"></i></div>
+                        <div class="cv-details">
+                            <h3 data-tr="Yabancı Dil" data-en="Foreign Language">Yabancı Dil</h3>
+                            <div class="lang-pill">
+                                <i class="fas fa-certificate" style="color:var(--color-accent)" aria-hidden="true"></i>
+                                <span>İngilizce</span>
+                                <span class="exam">YÖKDİL</span>
+                                <span class="score">89</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             Publications Section
+        ============================================================ -->
+        <section id="publications" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-tr="Yayınlar" data-en="Publications">Yayınlar</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="publications-content">
+
+                    <!-- SSCI & SCOPUS Makaleler -->
+                    <div class="pub-category reveal">
+                        <div class="category-header">
+                            <span class="category-title">
+                                <i class="fas fa-globe" aria-hidden="true"></i>
+                                <span data-tr="Uluslararası Dergilerde Makaleler" data-en="International Journal Articles">Uluslararası Dergilerde Makaleler</span>
+                            </span>
+                            <span class="category-count">2</span>
+                        </div>
+                        <ul class="pub-list">
+                            <li class="pub-card">
+                                <span class="pub-year">2026</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">
+                                        State apparatus vs. surrogate sphere: a comparative analysis of domestic and international media in Turkish elections
+                                        <span class="pub-badges">
+                                            <span class="badge badge-ssci">SSCI</span>
+                                        </span>
+                                    </p>
+                                    <p class="pub-authors">Demirel, S. ve Demirel, N. B.</p>
+                                    <p class="pub-venue">Journal of Information Technology &amp; Politics</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">
+                                        Social Perception of Artificial Intelligence on Twitter: A Comparative Study on Global South and Global North Countries
+                                        <span class="pub-badges">
+                                            <span class="badge badge-scopus">SCOPUS</span>
+                                        </span>
+                                    </p>
+                                    <p class="pub-authors">Demirel, S., Çakıcı, Z. ve Bulur, N.</p>
+                                    <p class="pub-venue">The Russian Sociological Review, 23(4), 48–79</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Ulusal Hakemli Makaleler -->
+                    <div class="pub-category reveal">
+                        <div class="category-header">
+                            <span class="category-title">
+                                <i class="fas fa-newspaper" aria-hidden="true"></i>
+                                <span data-tr="Ulusal Hakemli Dergilerde Makaleler" data-en="National Peer-Reviewed Journal Articles">Ulusal Hakemli Dergilerde Makaleler</span>
+                            </span>
+                            <span class="category-count">5</span>
+                        </div>
+                        <ul class="pub-list">
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Sosyal medyada politik aktör olarak yapay zeka: Aktör-ağ teorisi bağlamında Grok yapay zekâ asistanı</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-venue">Galatasaray Üniversitesi İletişim Dergisi, (43)</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Exploring reflections of the 2023 Kahramanmaraş earthquake on X: A computational study on Türkiye and Syria</p>
+                                    <p class="pub-authors">Demirel, S., Çakıcı, Z., &amp; Bulur, N.</p>
+                                    <p class="pub-venue">Akademik İncelemeler Dergisi, (1), 143–171</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Media representations of climate change in Türkiye: A multi-method analysis of climate change news on X</p>
+                                    <p class="pub-authors">Bulur, N., Demirel, S., &amp; Çakıcı, Z.</p>
+                                    <p class="pub-venue">Gümüşhane Üniversitesi İletişim Fakültesi Elektronik Dergisi</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Dataism as a new form of politics</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">Ege Üniversitesi İletişim Fakültesi Yeni Düşünceler Hakemli E-Dergisi, 66–81</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Covid-19 sürecinde sosyal medya uygulamaları ve karşı gözetim stratejileri: Nitel bir araştırma</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">İletişim Çalışmaları Dergisi, 7(3), 487–501</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Uluslararası Kitap Bölümleri (SCOPUS) -->
+                    <div class="pub-category reveal">
+                        <div class="category-header">
+                            <span class="category-title">
+                                <i class="fas fa-book-open" aria-hidden="true"></i>
+                                <span data-tr="Uluslararası Kitap Bölümleri" data-en="International Book Chapters">Uluslararası Kitap Bölümleri</span>
+                                <span class="pub-badges" style="display:inline-flex;margin-left:6px;">
+                                    <span class="badge badge-scopus">SCOPUS</span>
+                                </span>
+                            </span>
+                            <span class="category-count">3</span>
+                        </div>
+                        <ul class="pub-list">
+                            <li class="pub-card">
+                                <span class="pub-year">2026</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Attracting attention in the age of digital addiction: Content analysis of short-form video in the attention economy</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-note">ISBN: 9798337366654</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Fact-checking and propaganda: The case of fact-checking Turkey</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-note">ISBN: 9798337326078</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2024</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Utilizing artificial intelligence for text classification in communication sciences: Reliability of ChatGPT models in Turkish texts</p>
+                                    <p class="pub-authors">Demirel, S., Bulur, N., &amp; Çakıcı, Z.</p>
+                                    <p class="pub-note">ISBN: 9798369318300</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Ulusal Kitap ve Kitap Bölümleri -->
+                    <div class="pub-category reveal">
+                        <div class="category-header">
+                            <span class="category-title">
+                                <i class="fas fa-book" aria-hidden="true"></i>
+                                <span data-tr="Ulusal Kitap ve Kitap Bölümleri" data-en="National Books and Book Chapters">Ulusal Kitap ve Kitap Bölümleri</span>
+                            </span>
+                            <span class="category-count">6</span>
+                        </div>
+                        <ul class="pub-list">
+                            <li class="pub-card">
+                                <span class="pub-year">2026</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Gelişmiş yapay zekada etik meseleler</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-note">ISBN: 978-975-545-306-4</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Tekno-politik çağda yeşil kimlik: Ağ toplumunda ekolojik mücadele</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-note">ISBN: 978-625-385-542-0</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2023</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">İptal kültürü</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-note">ISBN: 9876253971434</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Dijital medyada toplumsallaşma: Suç olgusunun üretimi ve algısal düzlemde tüketimi</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-note">ISBN: 978-625-8223-99-6</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kültür endüstrisi ve postyapısalcı paradigma: Özgürleşme olanağı</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-note">ISBN: 978-625-8108-94-1</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Bir Amerikan dizisi olan Tyrant'ın kültürel diplomasi bağlamında göstergebilimsel çözümlemesi</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-note">ISBN: 978-605-9594-95-0</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Konferans Bildirileri -->
+                    <div class="pub-category reveal">
+                        <div class="category-header">
+                            <span class="category-title">
+                                <i class="fas fa-microphone-alt" aria-hidden="true"></i>
+                                <span data-tr="Uluslararası ve Ulusal Konferans Bildirileri" data-en="International and National Conference Proceedings">Uluslararası ve Ulusal Konferans Bildirileri</span>
+                            </span>
+                            <span class="category-count">17</span>
+                        </div>
+                        <ul class="pub-list">
+                            <li class="pub-card">
+                                <span class="pub-year">2026</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kusursuzluğun tiranlığı: Yapay zeka tarafından üretilen 'hiper-gerçek' görsellerde failliğin yitimi</p>
+                                    <p class="pub-authors">Demirel, N. B.</p>
+                                    <p class="pub-venue">3. Ankara Sosyal ve Beşeri Bilimler Kongresi, Ankara</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2025</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Artificial intelligence and digital communication: A study on OpenAI's TikTok presence</p>
+                                    <p class="pub-authors">Çakıcı, Z., &amp; Bulur, N.</p>
+                                    <p class="pub-venue">NEWPATH: Artificial Intelligence: Technological, Social, and Cultural Ties, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2024</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">İklim değişikliği tartışmalarının sosyal kimlik ve tekno-politika bağlamında bir analizi</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">11. Uluslararası İletişim Günleri Dijital Eşitsizlik ve Veri Sömürgeciliği Sempozyumu, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2024</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Küresel güney perspektifinden üretken yapay zekâ: Türkiye'deki gazetecilerin ve haber kuruluşlarının tweetleri üzerine bir analiz</p>
+                                    <p class="pub-authors">Bulur, N., Demirel, S., &amp; Çakıcı, Z.</p>
+                                    <p class="pub-venue">11. Uluslararası İletişim Günleri Dijital Eşitsizlik ve Veri Sömürgeciliği Sempozyumu, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2024</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Türkiye'de kamu medyasında partizanlaşma: Anadolu Ajansı ve TRT'nin seçim dönemi tweetleri üzerine bir analiz</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">11. Uluslararası İletişim Günleri Dijital Eşitsizlik ve Veri Sömürgeciliği Sempozyumu, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2023</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kamusal alan olarak hashtag'ler ve tekno-politika bağlamında yurttaş katılımı</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">10. Uluslararası İletişim Günleri — Dijital Kapitalizm ve İletişim, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">ABD'nin kültürel diplomasi aracı olarak dizi sektörü üzerine bir örnek incelemesi</p>
+                                    <p class="pub-authors">Bulur, N., &amp; Fidan, M. E.</p>
+                                    <p class="pub-venue">9. Uluslararası İletişim Günleri, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2022</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Rusya-Ukrayna Savaşı'nın görsel iletişimde temsili üzerine bir inceleme</p>
+                                    <p class="pub-authors">Bulur, N., &amp; Fidan, M. E.</p>
+                                    <p class="pub-venue">9. Uluslararası İletişim Günleri, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kriz dönemlerinde bilgi edinme pratikleri: COVID-19 pandemisi</p>
+                                    <p class="pub-authors">Bulur, N., &amp; Fidan, M. E.</p>
+                                    <p class="pub-venue">8. Uluslararası İletişim Günleri / Dijital Çağda Kriz İletişimi Sempozyumu, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kriz iletişiminde yerel ağızların kullanımı: COVID-19 sürecinde billboard örnekleri üzerine bir inceleme</p>
+                                    <p class="pub-authors">Fidan, M. E., &amp; Bulur, N.</p>
+                                    <p class="pub-venue">8. Uluslararası İletişim Günleri, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">COVID-19 pandemisinde Youtube'un toplumsal etkisi üzerine bir araştırma</p>
+                                    <p class="pub-authors">Bulur, N., &amp; Fidan, M. E.</p>
+                                    <p class="pub-venue">8. Uluslararası İletişim Günleri, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Kriz dönemi müze iletişimi: Covid Art Museum örneği</p>
+                                    <p class="pub-authors">Fidan, M. E., &amp; Bulur, N.</p>
+                                    <p class="pub-venue">8. Uluslararası İletişim Günleri, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Leo Löwenthal'ın düşüncelerinin postyapısalcı paradigma üzerinden bir yorumu</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">Uluslararası Anadolu Sanat Sempozyumu, Eskişehir</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Covid-19 sürecinde sosyal medya uygulamaları ve karşı gözetim stratejileri: Nitel bir araştırma</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">3. Uluslararası İletişim ve Teknoloji Kongresi (CTC), İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2021</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Bertold Brecht'in sanat anlayışının işlevselcilik paradigması etrafında bir değerlendirmesi</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">I. Lisansüstü Sosyal Bilimler Sempozyumu, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2020</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Dijital medya okuryazarlığı: Üniversite öğrencilerinin medya kullanım pratikleri üzerine bir inceleme</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">7. Uluslararası İletişim Günleri: Dijital Çağda İletişim Eğitimi, İstanbul</p>
+                                </div>
+                            </li>
+                            <li class="pub-card">
+                                <span class="pub-year">2019</span>
+                                <div class="pub-body">
+                                    <p class="pub-title">Viral reklamlar ile geleneksel reklamların duygusal çekicilik açısından karşılaştırılması</p>
+                                    <p class="pub-authors">Bulur, N.</p>
+                                    <p class="pub-venue">6. Uluslararası İletişim Günleri / Dijital Dönüşüm</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             Contact Section
+        ============================================================ -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-tr="İletişim" data-en="Contact">İletişim</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="contact-content reveal">
+                    <p class="contact-intro"
+                       data-tr="Benimle iletişime geçmek için aşağıdaki formu kullanabilir veya <a href='mailto:neslihan.bulur@uskudar.edu.tr' class='inline-link'>e-posta adresim</a> üzerinden ulaşabilirsiniz."
+                       data-en="You can use the form below or reach me via <a href='mailto:neslihan.bulur@uskudar.edu.tr' class='inline-link'>my email address</a>.">
+                        Benimle iletişime geçmek için aşağıdaki formu kullanabilir veya
+                        <a href="mailto:neslihan.bulur@uskudar.edu.tr" class="inline-link">e-posta adresim</a>
+                        üzerinden ulaşabilirsiniz.
+                    </p>
+                    <form action="https://formsubmit.co/neslihan.bulur@uskudar.edu.tr" method="POST" class="contact-form" id="contactForm">
+                        <input type="hidden" name="_subject" value="Akademik Profil — Yeni Mesaj">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                        <div class="form-group">
+                            <label for="nameInput" data-tr="Adınız Soyadınız" data-en="Full Name">Adınız Soyadınız</label>
+                            <input type="text" id="nameInput" name="name" class="form-control" required
+                                   data-tr-placeholder="Adınız Soyadınız" data-en-placeholder="Your full name"
+                                   placeholder="Adınız Soyadınız">
+                        </div>
+                        <div class="form-group">
+                            <label for="emailInput" data-tr="E-posta Adresiniz" data-en="Email Address">E-posta Adresiniz</label>
+                            <input type="email" id="emailInput" name="email" class="form-control" required
+                                   data-tr-placeholder="E-posta adresiniz" data-en-placeholder="Your email address"
+                                   placeholder="E-posta adresiniz">
+                        </div>
+                        <div class="form-group">
+                            <label for="messageInput" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
+                            <textarea id="messageInput" name="message" class="form-control" required
+                                      data-tr-placeholder="Mesajınızı buraya yazın..." data-en-placeholder="Write your message here..."
+                                      placeholder="Mesajınızı buraya yazın..."></textarea>
+                        </div>
+
+                        <!-- CAPTCHA -->
+                        <div class="form-group">
+                            <label for="captchaInput">
+                                <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                                <span data-tr=" Güvenlik Sorusu: " data-en=" Security Question: "> Güvenlik Sorusu: </span>
+                                <strong id="captchaQuestion"></strong>
+                            </label>
+                            <input type="number" id="captchaInput" class="form-control" required
+                                   data-tr-placeholder="Cevabınızı yazın" data-en-placeholder="Enter your answer"
+                                   placeholder="Cevabınızı yazın">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            <span data-tr="Mesaj Gönder" data-en="Send Message">Mesaj Gönder</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         Footer
+    ============================================================ -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <p>
+                    &copy; <span id="currentYear"></span> Dr. Neslihan Bulur Demirel.
+                    <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span>
+                </p>
+            </div>
+            <div class="footer-social">
+                <a href="mailto:neslihan.bulur@uskudar.edu.tr" title="E-posta" aria-label="E-posta">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                </a>
+                <a href="https://orcid.org/0000-0001-6148-5556" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID">
+                    <i class="fab fa-orcid" aria-hidden="true"></i>
+                </a>
+                <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.researchgate.net/" target="_blank" rel="noopener noreferrer" title="ResearchGate" aria-label="ResearchGate">
+                    <i class="fab fa-researchgate" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
