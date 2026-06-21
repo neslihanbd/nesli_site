@@ -15,6 +15,10 @@
     <meta property="og:title" content="Dr. Neslihan Bulur Demirel | Akademik Profil">
     <meta property="og:description" content="Üsküdar Üniversitesi Yeni Medya ve İletişim Bölümü araştırmacısı.">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="/profile.jpeg">
+
+    <!-- Netlify / Canonical -->
+    <link rel="canonical" href="https://neslihanbulurcv.netlify.app/">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -622,10 +626,11 @@
                         <a href="mailto:neslihan.bulur@uskudar.edu.tr" class="inline-link">e-posta adresim</a>
                         üzerinden ulaşabilirsiniz.
                     </p>
-                    <form action="https://formsubmit.co/neslihan.bulur@uskudar.edu.tr" method="POST" class="contact-form" id="contactForm">
-                        <input type="hidden" name="_subject" value="Akademik Profil — Yeni Mesaj">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                    <!-- Netlify Forms: bu form Netlify tarafından otomatik algılanır -->
+                    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/success.html" class="contact-form" id="contactForm">
+                        <input type="hidden" name="form-name" value="contact">
+                        <input type="hidden" name="subject" value="Akademik Profil — Yeni Mesaj">
+                        <p style="display:none"><label>Bot field: <input name="bot-field"></label></p>
 
                         <div class="form-group">
                             <label for="nameInput" data-tr="Adınız Soyadınız" data-en="Full Name">Adınız Soyadınız</label>

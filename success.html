@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesajınız İletildi | Dr. Neslihan Bulur Demirel</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .success-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        .success-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 4rem 3rem;
+            max-width: 520px;
+            box-shadow: var(--shadow-lg);
+        }
+        .success-icon {
+            font-size: 4rem;
+            color: #22c55e;
+            margin-bottom: 1.5rem;
+        }
+        .success-card h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .success-card p {
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+        .countdown {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="success-page">
+        <div class="success-card">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h1>Mesajınız İletildi!</h1>
+            <p>Teşekkür ederim. Mesajınızı aldım ve en kısa sürede size geri döneceğim.</p>
+            <p class="countdown">Ana sayfaya yönlendiriliyorsunuz... <span id="sec">5</span></p>
+            <a href="/" class="btn btn-primary">
+                <i class="fas fa-home"></i> Ana Sayfaya Dön
+            </a>
+        </div>
+    </div>
+    <script>
+        // Load saved theme
+        const t = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', t);
+        // Countdown redirect
+        let s = 5;
+        const el = document.getElementById('sec');
+        const iv = setInterval(() => {
+            s--;
+            if (el) el.textContent = s;
+            if (s <= 0) { clearInterval(iv); window.location.href = '/'; }
+        }, 1000);
+    </script>
+</body>
+</html>
