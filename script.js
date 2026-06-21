@@ -187,50 +187,6 @@ document.addEventListener('DOMContentLoaded', () => {
         revealEls.forEach(el => el.classList.add('visible'));
     }
 
-    // =========================================================================
-    // Typewriter Effect for Hero Title
-    // =========================================================================
-    const titleEl = document.getElementById('typedTitle');
-    if (titleEl) {
-        const titlesTR = ['Dr.', 'Akademisyen', 'Araştırmacı'];
-        const titlesEN = ['Dr.', 'Scholar', 'Researcher'];
-        let idx = 0;
-        let charIdx = 0;
-        let deleting = false;
-        let isPaused = false;
-
-        function getTitle() {
-            return currentLang === 'en' ? titlesEN[idx] : titlesTR[idx];
-        }
-
-        function type() {
-            if (isPaused) return;
-            const current = getTitle();
-
-            if (!deleting) {
-                charIdx++;
-                titleEl.textContent = current.slice(0, charIdx);
-                if (charIdx === current.length) {
-                    isPaused = true;
-                    setTimeout(() => { isPaused = false; deleting = true; type(); }, 2200);
-                    return;
-                }
-                setTimeout(type, 90);
-            } else {
-                charIdx--;
-                titleEl.textContent = current.slice(0, charIdx);
-                if (charIdx === 0) {
-                    deleting = false;
-                    idx = (idx + 1) % titlesTR.length;
-                    setTimeout(type, 400);
-                    return;
-                }
-                setTimeout(type, 50);
-            }
-        }
-
-        setTimeout(type, 600);
-    }
 
     // =========================================================================
     // Math CAPTCHA for Contact Form
